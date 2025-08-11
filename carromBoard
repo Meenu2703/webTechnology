@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>carom</title>
+	<meta name="viewport" content="width=device-width;initial-scale=1.0">
+	<style>
+			*{
+				box-sizing:border-box;
+				margin:0;
+				padding:0;
+				
+			}
+			.main{
+				height:40vw;
+				width:40vw;
+				border:3vw solid #412003;
+				background-color:#F3AE51;
+				border-radius:1vw;
+				
+				}
+			.small1,.small2,.small3,.small4{
+				width:3vw;
+				height:3vw;
+				border-radius:50%;
+				background-color:black;
+				position:absolute;
+			}
+			.small2{
+				
+				position:absolute;
+				left:34vw;
+				top:3vw;	
+			}
+		    .small3{
+				position:absolute;
+				left:3vw;
+				top:34vw;	
+			}
+		    .small4{
+				position:absolute;
+				left:34vw;
+				top:34vw;	
+			}
+			.ovl,.ovl2,.ovl3,.ovl4{
+				border:1px solid white;
+				
+				width:20vw;
+				height:2vw;
+				position:absolute;
+				left:10vw;
+				top:9vw;
+				border-radius:10em;
+			}
+			.ovl3{
+				top:29vw;
+			}
+			.ovl2{
+				transform: rotate(90deg);
+				left:-2vw;
+				top:19vw;
+			}
+			.ovl4{
+				transform: rotate(90deg);
+				left:22vw;
+				top:19vw;
+			}
+			.coin,.coin2,.coin3,.coin4,.coin5{
+				width:2vw;
+				height:2vw;
+				border-radius:50%;
+				
+				position:absolute;
+				z-index:2;
+			}
+			.coin{
+
+				left:19vw;
+				top:19vw;
+				background-color:brown;
+				}
+			.coin2{
+
+				left:19vw;
+				top:17vw;
+				background-color:black;
+			}
+			.coin3{
+
+				left:19vw;
+				top:21vw;
+				background-color:black;
+			}
+			.coin4{
+
+				left:21vw;
+				top:19vw;
+				background-color:black;
+			}
+			.coin5{
+
+				left:17vw;
+				top:19vw;
+				background-color:black;
+			}
+			.circ{
+				width:10vw;
+				height:10vw;
+				background-color:#F3AE51;
+				border-radius:50%;
+				position:absolute;
+				top:15vw;
+				left:15vw;
+				border:1vw solid red;
+					z-index:1;
+			}
+			.bcirc{
+				width:12vw;
+				height:12vw;
+				background-color:#F3AE51;
+				border-radius:50%;
+				position:absolute;
+				top:14vw;
+				left:14vw;
+				border:1px solid black;
+			
+			}
+			.striker{
+				width:3vw;
+				height:3vw;
+				border-radius:50%;
+				background-color:yellow;
+				position:absolute;
+				left:30.5vw;
+				top:18vw;
+				z-index:3;
+				animation-name:strike;
+				animation-duration:2s;
+				animation-delay:2s;
+				animation-iteration-count:1;
+				animation-timing-function:ease-out;
+				animation-fill-mode:forwards;
+			}
+			@keyframes strike{
+				50%{
+					left:23vw;
+					top:18vw;
+				}
+				100%{
+					left:23vw;
+					top:18vw;
+				}
+			}
+			
+	</style>
+</head>
+<body>
+	<div class="main">
+		<div class="ovl"></div>
+		<div class="ovl2"></div>
+		<div class="ovl3"></div>
+		<div class="ovl4"></div>
+
+		<div class="small1"></div>
+		<div class="small2"></div>
+		<div class="small3"></div>
+		<div class="small4"></div>
+		<div class="coin"></div>
+		<div class="coin2"></div>
+		<div class="coin3"></div>
+		<div class="coin4"></div>
+		<div class="coin5"></div>
+		<div class="circ"></div>
+		<div class="bcirc"></div>
+		<div class="striker"></div>
+		</div>
+	</div>
+</body>
+</html>
